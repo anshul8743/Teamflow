@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your profile | TeamFlow</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body data-page="dashboard" hidden>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark"></span>TeamFlow</div>
+    <nav class="nav"><a href="/workspaces.html">Workspaces</a><a href="/dashboard.html" aria-current="page">Profile</a></nav>
+    <div class="topbar-right">
+      <span class="avatar" id="nav-avatar"></span>
+      <button class="btn ghost" id="logout" type="button">Log out</button>
+    </div>
+  </header>
+  <main class="page">
+    <h1 id="hello">Welcome</h1>
+
+    <section class="panel">
+      <h2>Profile picture</h2>
+      <form id="avatar-form" class="avatar-row">
+        <span class="avatar lg" id="big-avatar"></span>
+        <div>
+          <input type="file" name="avatar" accept="image/png,image/jpeg,image/webp" aria-label="Choose a profile picture" required>
+          <p class="hint">JPG, PNG or WebP, up to 2 MB.</p>
+          <button class="btn" type="submit">Upload picture</button>
+          <p class="msg" role="alert"></p>
+        </div>
+      </form>
+    </section>
+
+    <section class="panel">
+      <h2>Profile details</h2>
+      <form id="profile-form" novalidate>
+        <label for="p-name">Full name</label>
+        <input id="p-name" name="name" type="text" required>
+        <label for="p-email">Email</label>
+        <input id="p-email" name="email" type="email" required>
+        <button class="btn" type="submit">Save changes</button>
+        <p class="msg" role="alert"></p>
+      </form>
+    </section>
+
+    <section class="panel">
+      <h2>Change password</h2>
+      <form id="password-form" novalidate>
+        <label for="cur">Current password</label>
+        <input id="cur" name="currentPassword" type="password" autocomplete="current-password" required>
+        <label for="new">New password</label>
+        <input id="new" name="newPassword" type="password" autocomplete="new-password" minlength="8" required>
+        <button class="btn" type="submit">Change password</button>
+        <p class="msg" role="alert"></p>
+      </form>
+    </section>
+  </main>
+  <script src="/js/api.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>

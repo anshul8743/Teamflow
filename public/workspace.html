@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Workspace | TeamFlow</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body data-page="workspace" hidden>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark"></span>TeamFlow</div>
+    <nav class="nav"><a href="/workspaces.html" >Workspaces</a><a href="/dashboard.html">Profile</a></nav>
+    <div class="topbar-right">
+      <span class="avatar" id="nav-avatar"></span>
+      <button class="btn ghost" id="logout" type="button">Log out</button>
+    </div>
+  </header>
+  <main class="page wide">
+    <div>
+      <div class="page-head"><h1 id="ws-name">Workspace</h1><span id="ws-role" class="badge"></span></div>
+      <p class="hint" id="ws-desc"></p>
+    </div>
+
+    <section class="panel">
+      <h2>Members</h2>
+      <div id="members"></div>
+      <p class="msg" id="members-msg" role="alert"></p>
+    </section>
+
+    <section class="panel" id="invite-panel" hidden>
+      <h2>Invite someone</h2>
+      <p class="hint">They get an email with a link that works for 7 days. They must sign up or log in with that same email.</p>
+      <form id="invite-form" class="inline-form" novalidate>
+        <input name="email" type="email" placeholder="teammate@company.com" aria-label="Email to invite" required>
+        <select name="role" id="invite-role" aria-label="Role"></select>
+        <button class="btn" type="submit">Send invite</button>
+        <p class="msg" role="alert" style="flex-basis:100%"></p>
+      </form>
+    </section>
+
+    <section class="panel" id="pending-panel" hidden>
+      <h2>Pending invitations</h2>
+      <div id="pending"></div>
+    </section>
+
+    <section class="panel" id="settings-panel" hidden>
+      <h2>Workspace settings</h2>
+      <form id="settings-form" novalidate>
+        <label for="s-name">Name</label>
+        <input id="s-name" name="name" type="text" maxlength="50" required>
+        <label for="s-desc">Description</label>
+        <input id="s-desc" name="description" type="text" maxlength="200">
+        <button class="btn" type="submit">Save settings</button>
+        <p class="msg" role="alert"></p>
+      </form>
+    </section>
+
+    <section class="panel danger-zone">
+      <h2>Danger zone</h2>
+      <div id="danger"></div>
+      <p class="msg" id="danger-msg" role="alert"></p>
+    </section>
+  </main>
+  <script src="/js/api.js"></script>
+  <script src="/js/workspaces.js"></script>
+</body>
+</html>

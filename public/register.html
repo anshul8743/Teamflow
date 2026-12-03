@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Create account | TeamFlow</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body data-page="register">
+  <main class="auth">
+    <section class="auth-form-side">
+      <div class="auth-card">
+        <div class="brand"><span class="brand-mark"></span>TeamFlow</div>
+        <h1>Create your account</h1>
+        <p class="sub">Free to start. Invite your team after you sign up.</p>
+        <form id="register-form" novalidate>
+          <label for="name">Full name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+          <label for="email">Work email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" autocomplete="new-password" minlength="8" required>
+          <p class="hint">At least 8 characters.</p>
+          <button class="btn block" type="submit">Create account</button>
+          <p class="msg" role="alert"></p>
+        </form>
+        <div class="links"><span>Already have an account?</span><a href="/index.html" data-next>Log in</a></div>
+      </div>
+    </section>
+    <aside class="auth-board" aria-hidden="true">
+      <h2>Plan the work. Assign it. Ship it together.</h2>
+      <div class="cols">
+        <div class="col"><b>To do</b><div class="chip">Draft launch brief</div><div class="chip warn">Review pricing</div></div>
+        <div class="col"><b>In progress</b><div class="chip">Design onboarding</div></div>
+        <div class="col"><b>Done</b><div class="chip done">Set up workspace</div><div class="chip done">Invite the team</div></div>
+      </div>
+    </aside>
+  </main>
+  <script src="/js/api.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>

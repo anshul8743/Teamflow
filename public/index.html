@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Log in | TeamFlow</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body data-page="login">
+  <main class="auth">
+    <section class="auth-form-side">
+      <div class="auth-card">
+        <div class="brand"><span class="brand-mark"></span>TeamFlow</div>
+        <h1>Log in</h1>
+        <p class="sub">Pick up where your team left off.</p>
+        <form id="login-form" novalidate>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" autocomplete="current-password" required>
+          <button class="btn block" type="submit">Log in</button>
+          <p class="msg" role="alert"></p>
+        </form>
+        <div class="links"><a href="/forgot.html">Forgot password?</a><a href="/register.html" data-next>Create an account</a></div>
+      </div>
+    </section>
+    <aside class="auth-board" aria-hidden="true">
+      <h2>Plan the work. Assign it. Ship it together.</h2>
+      <div class="cols">
+        <div class="col"><b>To do</b><div class="chip">Draft launch brief</div><div class="chip warn">Review pricing</div></div>
+        <div class="col"><b>In progress</b><div class="chip">Design onboarding</div></div>
+        <div class="col"><b>Done</b><div class="chip done">Set up workspace</div><div class="chip done">Invite the team</div></div>
+      </div>
+    </aside>
+  </main>
+  <script src="/js/api.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>

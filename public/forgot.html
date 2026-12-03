@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reset password | TeamFlow</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body data-page="forgot">
+  <main class="auth">
+    <section class="auth-form-side">
+      <div class="auth-card">
+        <div class="brand"><span class="brand-mark"></span>TeamFlow</div>
+        <h1>Reset your password</h1>
+        <p class="sub">Enter your email and we will send you a link that works for 15 minutes.</p>
+        <form id="forgot-form" novalidate>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+          <button class="btn block" type="submit">Send reset link</button>
+          <p class="msg" role="alert"></p>
+        </form>
+        <div class="links"><a href="/index.html">Back to log in</a></div>
+      </div>
+    </section>
+    <aside class="auth-board" aria-hidden="true">
+      <h2>Plan the work. Assign it. Ship it together.</h2>
+      <div class="cols">
+        <div class="col"><b>To do</b><div class="chip">Draft launch brief</div><div class="chip warn">Review pricing</div></div>
+        <div class="col"><b>In progress</b><div class="chip">Design onboarding</div></div>
+        <div class="col"><b>Done</b><div class="chip done">Set up workspace</div><div class="chip done">Invite the team</div></div>
+      </div>
+    </aside>
+  </main>
+  <script src="/js/api.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>

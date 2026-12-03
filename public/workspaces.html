@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Workspaces | TeamFlow</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body data-page="workspaces" hidden>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark"></span>TeamFlow</div>
+    <nav class="nav"><a href="/workspaces.html" aria-current="page">Workspaces</a><a href="/dashboard.html">Profile</a></nav>
+    <div class="topbar-right">
+      <span class="avatar" id="nav-avatar"></span>
+      <button class="btn ghost" id="logout" type="button">Log out</button>
+    </div>
+  </header>
+  <main class="page wide">
+    <h1>Your workspaces</h1>
+    <div class="ws-grid" id="ws-list"></div>
+
+    <section class="panel">
+      <h2>Create a workspace</h2>
+      <p class="hint">A workspace is a shared space for one team or company. You will be its owner.</p>
+      <form id="create-form" novalidate>
+        <label for="ws-name-in">Workspace name</label>
+        <input id="ws-name-in" name="name" type="text" maxlength="50" required>
+        <label for="ws-desc-in">Description (optional)</label>
+        <input id="ws-desc-in" name="description" type="text" maxlength="200">
+        <button class="btn" type="submit">Create workspace</button>
+        <p class="msg" role="alert"></p>
+      </form>
+    </section>
+  </main>
+  <script src="/js/api.js"></script>
+  <script src="/js/workspaces.js"></script>
+</body>
+</html>

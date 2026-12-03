@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Choose a new password | TeamFlow</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body data-page="reset">
+  <main class="auth">
+    <section class="auth-form-side">
+      <div class="auth-card">
+        <div class="brand"><span class="brand-mark"></span>TeamFlow</div>
+        <h1>Choose a new password</h1>
+        <p class="sub">You will be signed out of all devices.</p>
+        <form id="reset-form" novalidate>
+          <label for="password">New password</label>
+          <input id="password" name="password" type="password" autocomplete="new-password" minlength="8" required>
+          <label for="confirm">Confirm new password</label>
+          <input id="confirm" name="confirm" type="password" autocomplete="new-password" required>
+          <button class="btn block" type="submit">Update password</button>
+          <p class="msg" role="alert"></p>
+        </form>
+      </div>
+    </section>
+    <aside class="auth-board" aria-hidden="true">
+      <h2>Plan the work. Assign it. Ship it together.</h2>
+      <div class="cols">
+        <div class="col"><b>To do</b><div class="chip">Draft launch brief</div><div class="chip warn">Review pricing</div></div>
+        <div class="col"><b>In progress</b><div class="chip">Design onboarding</div></div>
+        <div class="col"><b>Done</b><div class="chip done">Set up workspace</div><div class="chip done">Invite the team</div></div>
+      </div>
+    </aside>
+  </main>
+  <script src="/js/api.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>
